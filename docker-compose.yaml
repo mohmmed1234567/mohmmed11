@@ -1,0 +1,6 @@
+services:
+  calculator:
+    build: .
+    container_name: web_calc
+    ports:
+      - "8080:8080"
